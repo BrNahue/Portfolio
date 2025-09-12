@@ -30,7 +30,7 @@ function Proyects() {
         <div className="absolute w-3 h-3 bg-gray-200 rounded-full mt-1.5 -start-1.5 border border-white dark:border-gray-900 dark:bg-gray-700"></div>
         <time className="mb-1 text-sm font-normal leading-none text-gray-400 dark:text-gray-500">ToDo-App</time>
             <div className="flex flex-row space-x-4 mt-2 bg-gray-950 p-4 rounded-lg max-w-[600px]">
-                <img src={ToDoApp} alt="" className="h-40 w-70 object-cover"/>
+                <img src={ToDoApp} alt="" className="h-40 w-50 object-cover"/>
                 <div className="flex flex-col">
                   <p className="text-md font-normal leading-none text-gray-400 dark:text-gray-500 mt-3">Este es un proyecto de gestion de tareas, con registro de usuarios, hasheos de contraseñas y token de autentificacion. manejo de errores y una interfaz hecha con vite y react.</p>
                   <div className="shadow-lg mt-3 p-2 rounded-lg flex justify-center space-x-6 bg-gray-800 opacity-40">
